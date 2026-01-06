@@ -14,33 +14,17 @@ export default function ProfileMidBody() {
 
   const posts = useSelector((store) => store.posts.posts);
   const loading = useSelector((store) => store.posts.loading);
-  const dispatch = useDispatch();
+  // const dispatch = useDispatch();
 
-  /*
-  store = {
-    posts = { posts: [], loading: true }
-  }
-  */
-
-  // // Fetch posts based on user id
-  // const fetchPosts = (userId) => {
-  //   fetch(
-  //     `https://6c92099a-580b-4df5-a8a8-e288aa95db2b-00-2n3e9194lumds.pike.replit.dev/${userId}`
-  //   )
-  //     .then((response) => response.json())
-  //     .then((data) => setPosts(data))
-  //     .catch((error) => console.error("Error:", error));
-  // };
-
-  useEffect(() => {
-    const token = localStorage.getItem("authToken");
-    if (token) {
-      const decodedToken = jwtDecode(token);
-      const userId = decodedToken.id;
-      // fetchPosts(userId);
-      dispatch(fetchPostsByUser(userId));
-    }
-  }, [dispatch]);
+  // useEffect(() => {
+  //   const token = localStorage.getItem("authToken");
+  //   if (token) {
+  //     const decodedToken = jwtDecode(token);
+  //     const userId = decodedToken.id;
+  //     // fetchPosts(userId);
+  //     dispatch(fetchPostsByUser(userId));
+  //   }
+  // }, [dispatch]);
 
   return (
     <Col sm={6} className="bg-light" style={{ border: "1px solid lightgrey" }}>

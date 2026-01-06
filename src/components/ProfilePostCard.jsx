@@ -6,15 +6,15 @@ export default function ProfilePostCard({ content, postId }) {
   const pic =
     "https://pbs.twimg.com/profile_images/1587405892437221376/h167Jlb2_400x400.jpg";
 
-  useEffect(() => {
-    console.log(postId);
-    fetch(
-      `https://twitter-api-codewithmj.sigma-school-full-stack.repl.co/likes/post/${postId}`
-    )
-      .then((response) => response.json())
-      .then((data) => setLikes(data.length))
-      .catch((error) => console.error("Error:", error));
-  }, [postId]);
+  // useEffect(() => {
+  //   console.log(postId);
+  //   fetch(
+  //     `https://twitter-api-codewithmj.sigma-school-full-stack.repl.co/likes/post/${postId}`
+  //   )
+  //     .then((response) => response.json())
+  //     .then((data) => setLikes(data.length))
+  //     .catch((error) => console.error("Error:", error));
+  // }, [postId]);
 
   return (
     <Row

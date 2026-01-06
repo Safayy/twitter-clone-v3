@@ -6,13 +6,13 @@ import ProfileSideBar from "../components/ProfileSideBar";
 import ProfileMidBody from "../components/ProfileMidBody";
 
 export default function ProfilePage() {
-  const [authToken, setAuthToken] = useLocalStorage("authToken", "");
-  const navigate = useNavigate();
+  // const [authToken, setAuthToken] = useLocalStorage("authToken", "");
+  // const navigate = useNavigate();
 
-  useEffect(() => {
-    if (!authToken) navigate("/login");
-  }, [authToken, navigate]);
-  const handleLogout = () => setAuthToken("");
+  // useEffect(() => {
+  //   if (!authToken) navigate("/login");
+  // }, [authToken, navigate]);
+  // const handleLogout = () => setAuthToken("");
   return (
     <>
       <Container>
